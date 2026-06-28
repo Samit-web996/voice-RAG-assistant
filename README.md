@@ -24,7 +24,7 @@ The app works without an API key using a local grounded-answer fallback. To use 
 
 ```bash
 cd server
-copy .env.example .env
+copy .env
 ```
 
 Add your `OPENAI_API_KEY`, then restart the server.
